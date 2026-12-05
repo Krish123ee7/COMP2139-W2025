@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("COMP2139-ICE2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+24bd0827370bca747c74bd7cb791580ea7e9585b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d45c268e99fd04bf4b3222bfdb03cf2ac4c7c15")]
 [assembly: System.Reflection.AssemblyProductAttribute("COMP2139-ICE2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("COMP2139-ICE2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

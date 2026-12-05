@@ -54,7 +54,6 @@
 
                 <!-- Displays the project ID -->
                 <td>@project.ProjectId</td>
-                <td><a asp-controller="ProjectTask" asp-action="Index" asp-route-projectId="@project.ProjectId" class="btn btn-danger">View Tasks</a></td>
 
                 <!-- Displays the project name -->
                 <td>@Html.DisplayFor(modelItem => project.Name, "ProjectName")</td> <!-- Uses ProjectName.cshtml -->
